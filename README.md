@@ -1,5 +1,6 @@
 # QRAMP
 
+[![QRAMP v0.1.3](https://img.shields.io/badge/QRAMP-v0.1.3-136959.svg)](https://github.com/Zhangtijerry/QRAMP/releases/tag/v0.1.3)
 [![v0.1.2 archive DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24345237.svg)](https://doi.org/10.5281/zenodo.24345237)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![CI](https://github.com/Zhangtijerry/QRAMP/actions/workflows/ci.yml/badge.svg)](https://github.com/Zhangtijerry/QRAMP/actions/workflows/ci.yml)
@@ -17,6 +18,16 @@ and acceptance requirements. Operators re-scan after changes and supply the new
 inventory to `verify`; checks report pass, fail, deferred, or manual outcomes.
 
 MIT license · Python ≥ 3.10
+
+## Version 0.1.3
+
+The [path fix](https://github.com/Zhangtijerry/QRAMP/commit/437eeb23cbd139228f50d5c3cc3d9225ff91f03e) resolves file paths when scanning so that relative scan arguments do not add a directory prefix to task IDs. The planner still uses collector-relative paths. Regenerate older inventories and plans made with relative scan arguments before comparing IDs.
+
+With the source grammars and pytest installed, run the [path regression tests](tests/test_scan_paths.py) from the repository root.
+
+```bash
+python -m pytest -q tests/test_scan_paths.py
+```
 
 ## Install
 
@@ -67,13 +78,17 @@ For the paper’s scheduling results, see [revision2-results/](revision2-results
 
 ## Citing QRAMP
 
+For the path correction and regression tests, cite Zhang, T. (2026). *QRAMP: cryptographic asset inventory and quantum-resistant migration planning* (Version 0.1.3) [Computer software]. [GitHub release](https://github.com/Zhangtijerry/QRAMP/releases/tag/v0.1.3) · [Citation metadata](CITATION.cff)
+
+For the original evaluation, cite the archived version below.
+
 Zhang, T. (2026). *QRAMP: cryptographic asset inventory and quantum-resistant migration planning* (Version 0.1.2) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24345237
 
-Version 0.1.2 was released on 18 November 2026. [GitHub release](https://github.com/Zhangtijerry/QRAMP/releases/tag/v0.1.2) · [Citation metadata](CITATION.cff)
+Version 0.1.2 was released on 18 November 2026. [GitHub release](https://github.com/Zhangtijerry/QRAMP/releases/tag/v0.1.2) · [v0.1.2 citation metadata](https://github.com/Zhangtijerry/QRAMP/blob/v0.1.2/CITATION.cff)
 
 The raw scheduling outputs for Tables 7–8 and Figure 3 were added after the release. [Download or inspect the results at commit d874e6a](https://github.com/Zhangtijerry/QRAMP/tree/d874e6a441d75f77abb2ba9d414483c241e7955e/revision2-results).
 
-## Version 0.1.2
+## Version 0.1.2 evaluation
 
 See [the validation notes](REVIEW2_NOTES.md) for measured results and limitations. Source queries are unchanged. Import aliases can hide MD5,
 and a new SHA-1 identity beside SHA-256 can leave both original MD5 tasks passed.

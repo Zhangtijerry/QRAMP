@@ -5,6 +5,13 @@ All notable changes to QRAMP will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.1.3]
+
+- Resolve file paths at scan time to prevent extra directory prefixes in task IDs when users pass relative scan paths. Retain collector-relative paths for scheduling.
+- Match excluded source directories by name beneath the scan root. Keep files in directories whose names merely contain an excluded name.
+- Add regression tests for relative and absolute scan arguments and directory filtering in `tests/test_scan_paths.py`.
+- Include the raw scheduling outputs added in d874e6a and the path correction from 437eeb2. The reported evaluation used v0.1.2.
+
 ## [0.1.2]
 
 - Derive task identities from collector-relative file paths or unchanged TLS

@@ -1,6 +1,8 @@
 # QRAMP User Manual
 
-## Version 0.1.2
+## Version 0.1.3
+
+This release includes the scan-path correction in commit 437eeb2. The evaluation reported in REVIEW2_NOTES.md used v0.1.2, archived at [Zenodo](https://doi.org/10.5281/zenodo.24345237).
 
 See REVIEW2_NOTES.md for the
 measured source/non-source comparisons, raw results, reproduction commands and
@@ -9,15 +11,14 @@ paths remain evidence provenance. `accepted` and CLI exit 0 cover selected
 observed task predicates only. The evidence explicitly reports
 `migration_status: not_established`. Import aliases can hide MD5, and adding
 SHA-1 beside SHA-256 can leave the original tasks accepted; run a fresh
-assessment and review the reported added identities. Independent human source
-annotation and full production validation have not been established.
+assessment and review the reported added identities. The original v0.1.2 pilot used AI-assisted reference labels. The pilot does not establish production-wide coverage.
 
 
-**Version 0.1.2** · Cryptographic asset inventory and quantum-resistant migration planning
+**Version 0.1.3** · Cryptographic asset inventory and quantum-resistant migration planning
 
 ---
 
-On the development branch, file collectors record absolute evidence paths when scanning. The planner uses paths relative to the collector root for task IDs. Regenerate inventories and plans produced by older versions with relative scan arguments before comparing task IDs. Source collectors skip named dependency and build directories beneath the selected scan root.
+In v0.1.3, file collectors record absolute evidence paths when scanning. The planner uses paths relative to the collector root for task IDs. Regenerate inventories and plans produced by older versions with relative scan arguments before comparing task IDs. Source collectors skip named dependency and build directories beneath the selected scan root.
 
 ## Changes in 0.1.1
 
@@ -166,7 +167,7 @@ python -c "import qramp; print(qramp.__version__)"
 ```
 
 ```
-0.1.2
+0.1.3
 ```
 
 Run the test suite:
@@ -702,7 +703,7 @@ certificates, so candidate-file and certificate totals need not be equal.
 
 | Component | Version |
 |---|---|
-| Package | 0.1.2 |
+| Package | 0.1.3 |
 | Rule pack | transition-2024.3 |
 | Provider map | provider-map-0.2 |
 | CycloneDX target | 1.6 |
@@ -730,10 +731,9 @@ MIT. Copyright (c) 2026 Ti Zhang.
   author  = {Zhang, Ti},
   title   = "{QRAMP}: cryptographic asset inventory and quantum-resistant migration planning",
   year    = {2026},
-  version = {0.1.2},
-  doi     = {10.5281/zenodo.24345237},
+  version = {0.1.3},
   license = {MIT},
-  url     = {https://doi.org/10.5281/zenodo.24345237}
+  url     = {https://github.com/Zhangtijerry/QRAMP/releases/tag/v0.1.3}
 }
 ```
 
