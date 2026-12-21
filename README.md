@@ -1,7 +1,7 @@
 # QRAMP
 
 [![QRAMP v0.1.3](https://img.shields.io/badge/QRAMP-v0.1.3-136959.svg)](https://github.com/Zhangtijerry/QRAMP/releases/tag/v0.1.3)
-[![v0.1.2 archive DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24345237.svg)](https://doi.org/10.5281/zenodo.24345237)
+[![QRAMP v0.1.3 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25496020.svg)](https://doi.org/10.5281/zenodo.25496020)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![CI](https://github.com/Zhangtijerry/QRAMP/actions/workflows/ci.yml/badge.svg)](https://github.com/Zhangtijerry/QRAMP/actions/workflows/ci.yml)
 [Revision demo notebook](examples/QRAMP_demo.ipynb)
@@ -78,15 +78,23 @@ For the paper’s scheduling results, see [revision2-results/](revision2-results
 
 ## Citing QRAMP
 
-For the path correction and regression tests, cite Zhang, T. (2026). *QRAMP: cryptographic asset inventory and quantum-resistant migration planning* (Version 0.1.3) [Computer software]. [GitHub release](https://github.com/Zhangtijerry/QRAMP/releases/tag/v0.1.3) · [Citation metadata](CITATION.cff)
+### Version 0.1.3 — path correction and regression tests
 
-For the original evaluation, cite the archived version below.
+Zhang, T. (2026). *QRAMP: cryptographic asset inventory and quantum-resistant migration planning* (Version 0.1.3) [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.25496020](https://doi.org/10.5281/zenodo.25496020)
 
-Zhang, T. (2026). *QRAMP: cryptographic asset inventory and quantum-resistant migration planning* (Version 0.1.2) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24345237
+[GitHub release](https://github.com/Zhangtijerry/QRAMP/releases/tag/v0.1.3) · [Citation metadata](CITATION.cff)
+
+### Version 0.1.2 — original evaluation
+
+Zhang, T. (2026). *QRAMP: cryptographic asset inventory and quantum-resistant migration planning* (Version 0.1.2) [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.24345237](https://doi.org/10.5281/zenodo.24345237)
 
 Version 0.1.2 was released on 18 November 2026. [GitHub release](https://github.com/Zhangtijerry/QRAMP/releases/tag/v0.1.2) · [v0.1.2 citation metadata](https://github.com/Zhangtijerry/QRAMP/blob/v0.1.2/CITATION.cff)
 
 The raw scheduling outputs for Tables 7–8 and Figure 3 were added after the release. [Download or inspect the results at commit d874e6a](https://github.com/Zhangtijerry/QRAMP/tree/d874e6a441d75f77abb2ba9d414483c241e7955e/revision2-results).
+
+### All versions
+
+For a general reference to QRAMP across releases, use the [Zenodo concept DOI](https://doi.org/10.5281/zenodo.21974849). To reproduce a specific result, cite the version used.
 
 ## Version 0.1.2 evaluation
 
